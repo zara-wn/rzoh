@@ -35,7 +35,7 @@ export default function WaitlistForm() {
           required
           aria-label="email address"
           placeholder="your email"
-          className="flex-1 h-12 rounded-2xl bg-[#3b3b3b] px-5 text-[15px] text-[#e5e5e5] placeholder:text-[#e5e5e5]/50 focus:outline-none focus:ring-2 focus:ring-[#e5e5e5]/40"
+          className="w-full sm:flex-1 h-12 rounded-2xl bg-[#3b3b3b] px-5 text-[15px] text-[#e5e5e5] placeholder:text-[#e5e5e5]/50 focus:outline-none focus:ring-2 focus:ring-[#e5e5e5]/40"
         />
         <button
           type="submit"
